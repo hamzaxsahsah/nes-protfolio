@@ -1,0 +1,20 @@
+{
+  "about": [
+    {
+      "fr_fr": "Développeur fullstack passionné évoluant efficacement au sein d'équipes pluridisciplinaires, pilotant les projets de l'architecture jusqu'au déploiement.",
+      "en_eh": "Passionate fullstack developer thriving in multidisciplinary teams, leading projects from architecture to deployment."
+    },
+    {
+      "fr_fr": "Je recherche constamment à résoudre des problèmes complexes et à construire des solutions numériques impactantes, alliant innovation et performance.",
+      "en_eh": "Always seeking to solve complex problems and build impactful digital solutions, combining innovation and performance."
+    },
+    {
+      "fr_fr": "Passionné par l'esthétique rétro et le code propre, j'aime créer des systèmes qui combinent IA, blockchain et design efficace. Toujours prêt pour le prochain défi ! 🚀",
+      "en_eh": "Retro aesthetics and clean code enthusiast, I love creating systems that blend AI, blockchain, and efficient design. Always ready for the next challenge! 🚀"
+    }
+  ],
+  "discoverGamesBtn": {
+    "fr_fr": "Découvrez mes jeux ! 🎮",
+    "en_eh": "Discover my games! 🎮"
+  }
+}

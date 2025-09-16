@@ -1,0 +1,47 @@
+[
+  {
+    "school": "ENSA KHOURIBGA",
+    "period": {
+      "fr_fr": "2024 – Présent",
+      "en_eh": "2024 – Present"
+    },
+    "degree": {
+      "fr_fr": "Doctorant en Blockchain et IA",
+      "en_eh": "PhD Student in Blockchain and AI"
+    },
+    "desc": {
+      "fr_fr": "Recherche sur l'intégration IA-Blockchain pour contrats intelligents NEXT-GEN et systèmes autonomes (transport, santé, éducation)",
+      "en_eh": "Research on AI-Blockchain integration for next-gen smart contracts and autonomous systems (transport, health, education)"
+    }
+  },
+  {
+    "school": "Académie Internationale Mohammed VI Aviation Civile",
+    "period": {
+      "fr_fr": "2020 – 2023",
+      "en_eh": "2020 – 2023"
+    },
+    "degree": {
+      "fr_fr": "Diplôme d'Ingénieur en Informatique",
+      "en_eh": "Engineering Degree in Computer Science"
+    },
+    "desc": {
+      "fr_fr": "Spécialisé en ingénierie logicielle, bases de données et conception de systèmes",
+      "en_eh": "Specialized in software engineering, databases, and system design"
+    }
+  },
+  {
+    "school": "Classes Préparatoires CPGE",
+    "period": {
+      "fr_fr": "2018 – 2020",
+      "en_eh": "2018 – 2020"
+    },
+    "degree": {
+      "fr_fr": "Physique, Chimie et Sciences Industrielles",
+      "en_eh": "Physics, Chemistry, and Industrial Sciences"
+    },
+    "desc": {
+      "fr_fr": "Classé parmi les 177 premiers de la promotion 2020",
+      "en_eh": "Ranked among the top 177 of the 2020 class"
+    }
+  }
+]

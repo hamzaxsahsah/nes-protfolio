@@ -1,0 +1,52 @@
+{
+  "games": [
+    {
+      "title": "Moroccan Mafia",
+      "desc": {
+        "fr_fr": "Jeu de rôle inspiré de la culture urbaine marocaine",
+        "en_eh": "Role-playing game inspired by Moroccan urban culture"
+      },
+      "link": "https://kaosman.itch.io"
+    },
+    {
+      "title": "Crazy Run",
+      "desc": {
+        "fr_fr": "Jeu de course rapide avec difficulté croissante",
+        "en_eh": "Fast-paced racing game with increasing difficulty"
+      },
+      "link": "https://kaosman.itch.io"
+    },
+    {
+      "title": "Knight v0.0.6",
+      "desc": {
+        "fr_fr": "Prototype médiéval avec IA ennemis et combat",
+        "en_eh": "Medieval prototype with enemy AI and combat"
+      },
+      "link": "https://kaosman.itch.io"
+    }
+  ],
+  "professional": [
+    {
+      "title": {
+        "fr_fr": "Système de Gestion RH",
+        "en_eh": "HR Management System"
+      },
+      "desc": {
+        "fr_fr": "Application web complète avec Django pour TEMASA",
+        "en_eh": "Full web app with Django for TEMASA"
+      },
+      "tech": ["Python", "Django", "SQLite"]
+    },
+    {
+      "title": {
+        "fr_fr": "Système de Génération Documents",
+        "en_eh": "Document Generation System"
+      },
+      "desc": {
+        "fr_fr": "Application fullstack Node.js pour gestion annexes",
+        "en_eh": "Fullstack Node.js app for annex management"
+      },
+      "tech": ["Node.js", "Express", "MongoDB"]
+    }
+  ]
+}

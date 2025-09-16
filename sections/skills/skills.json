@@ -1,0 +1,6 @@
+{
+  "languages": ["Python", "JavaScript", "HTML/CSS", "SQL", "C++", "C#", "Java"],
+  "frameworks": ["Django", "Flask", "React", "Angular", "Node.js", "Odoo"],
+  "databases": ["PostgreSQL", "MySQL", "MongoDB", "SQLite"],
+  "gameDev": ["Unity", "Godot", "GDScript"]
+}

@@ -1,0 +1,51 @@
+{
+  "posts": [
+    {
+      "id": "resume",
+      "title": {
+        "fr_fr": "Mon CV",
+        "en_eh": "My Resume"
+      },
+      "content": {
+        "fr_fr": "Ceci est un article factice pour tester l'affichage du CV.",
+        "en_eh": "This is a dummy article to test resume display."
+      },
+      "body": [
+        { "type": "text", "text": { "fr_fr": "Bienvenue sur mon CV.", "en_eh": "Welcome to my resume." } },
+        { "type": "image", "src": "https://via.placeholder.com/400x200", "caption": { "fr_fr": "Image de profil", "en_eh": "Profile Image" } },
+        { "type": "text", "text": { "fr_fr": "Voici une description détaillée de mon parcours.", "en_eh": "Here is a detailed description of my background." } }
+      ]
+    },
+    {
+      "id": "dummy1",
+      "title": {
+        "fr_fr": "Article de test 1",
+        "en_eh": "Test Article 1"
+      },
+      "content": {
+        "fr_fr": "Contenu factice pour l'article 1.",
+        "en_eh": "Dummy content for article 1."
+      },
+      "body": [
+        { "type": "text", "text": { "fr_fr": "Premier paragraphe de test.", "en_eh": "First test paragraph." } },
+        { "type": "image", "src": "https://via.placeholder.com/300x150", "caption": { "fr_fr": "Image de test", "en_eh": "Test Image" } },
+        { "type": "text", "text": { "fr_fr": "Deuxième paragraphe de test.", "en_eh": "Second test paragraph." } }
+      ]
+    },
+    {
+      "id": "dummy2",
+      "title": {
+        "fr_fr": "Article de test 2",
+        "en_eh": "Test Article 2"
+      },
+      "content": {
+        "fr_fr": "Contenu factice pour l'article 2.",
+        "en_eh": "Dummy content for article 2."
+      },
+      "body": [
+        { "type": "text", "text": { "fr_fr": "Article 2, texte d'introduction.", "en_eh": "Article 2, introduction text." } },
+        { "type": "image", "src": "https://via.placeholder.com/350x175", "caption": { "fr_fr": "Illustration", "en_eh": "Illustration" } }
+      ]
+    }
+  ]
+}

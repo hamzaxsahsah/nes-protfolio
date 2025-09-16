@@ -1,0 +1,32 @@
+[
+  {
+    "title": {
+      "fr_fr": "🥇 1ère Place Africathon",
+      "en_eh": "🥇 1st Place Africathon"
+    },
+    "desc": {
+      "fr_fr": "Hackathon national innovation ODD",
+      "en_eh": "National innovation hackathon SDGs"
+    }
+  },
+  {
+    "title": {
+      "fr_fr": "🥈 2e Place UNLEASH Hack",
+      "en_eh": "🥈 2nd Place UNLEASH Hack"
+    },
+    "desc": {
+      "fr_fr": "Hackathon mondial jeunes durabilité",
+      "en_eh": "Global youth sustainability hackathon"
+    }
+  },
+  {
+    "title": {
+      "fr_fr": "🌍 Global Shapers",
+      "en_eh": "🌍 Global Shapers"
+    },
+    "desc": {
+      "fr_fr": "Responsable Impact - Laâyoune",
+      "en_eh": "Impact Lead - Laayoune"
+    }
+  }
+]

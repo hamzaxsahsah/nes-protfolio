@@ -1,0 +1,68 @@
+{
+  "en_eh": {
+    "greeting": "Hello!",
+    "farewell": "Goodbye!",
+    "menu": {
+      "home": "Home",
+      "experience": "Experience",
+      "projects": "Projects",
+      "education": "Education",
+      "skills": "Skills",
+      "achievements": "Achievements",
+      "about": "About"
+    },
+    "heroTitle": "HAMZA SAHSAH",
+    "heroSubtitle": "Fullstack Developer Python/JavaScript",
+    "heroText": "Passionate about AI, Blockchain, and impactful digital solutions",
+    "contactBtn": "Contact me!",
+    "contact": ["📍 Casablanca, Morocco", "📞 +212601672182", "📧 sahsah.hamza.dev@gmail.com"],
+    "experienceTitle": "PROFESSIONAL EXPERIENCE",
+    "projectsTitle": "PROJECTS & ACHIEVEMENTS",
+    "gamesTitle": "Game Development",
+    "playBtn": "Play",
+    "professionalProjectsTitle": "Professional Projects",
+    "educationTitle": "EDUCATION",
+    "skillsTitle": "TECHNICAL SKILLS",
+    "achievementsTitle": "ACHIEVEMENTS & ENGAGEMENTS",
+    "aboutTitle": "ABOUT ME",
+    "aboutText": [
+      "Passionate fullstack developer thriving in multidisciplinary teams, leading projects from architecture to deployment.",
+      "Always seeking to solve complex problems and build impactful digital solutions, combining innovation and performance.",
+      "Retro aesthetics and clean code enthusiast, I love creating systems that blend AI, blockchain, and efficient design. Always ready for the next challenge! 🚀"
+    ],
+    "discoverGamesBtn": "Discover my games! 🎮"
+  },
+  "fr_fr": {
+    "greeting": "Bonjour!",
+    "farewell": "Au revoir!",
+    "menu": {
+      "home": "Accueil",
+      "experience": "Expérience",
+      "projects": "Projets",
+      "education": "Formation",
+      "skills": "Compétences",
+      "achievements": "Distinctions",
+      "about": "À Propos"
+    },
+    "heroTitle": "HAMZA SAHSAH",
+    "heroSubtitle": "Développeur Fullstack Python/JavaScript",
+    "heroText": "Passionné par l'IA, la Blockchain et les solutions numériques impactantes",
+    "contactBtn": "Contactez-moi !",
+    "contact": ["📍 Casablanca, Maroc", "📞 +212601672182", "📧 sahsah.hamza.dev@gmail.com"],
+    "experienceTitle": "EXPÉRIENCE PROFESSIONNELLE",
+    "projectsTitle": "PROJETS & RÉALISATIONS",
+    "gamesTitle": "Développement de Jeux",
+    "playBtn": "Jouer",
+    "professionalProjectsTitle": "Projets Professionnels",
+    "educationTitle": "FORMATION",
+    "skillsTitle": "COMPÉTENCES TECHNIQUES",
+    "achievementsTitle": "DISTINCTIONS & ENGAGEMENTS",
+    "aboutTitle": "À PROPOS DE MOI",
+    "aboutText": [
+      "Développeur fullstack passionné évoluant efficacement au sein d'équipes pluridisciplinaires, pilotant les projets de l'architecture jusqu'au déploiement.",
+      "Je recherche constamment à résoudre des problèmes complexes et à construire des solutions numériques impactantes, alliant innovation et performance.",
+      "Passionné par l'esthétique rétro et le code propre, j'aime créer des systèmes qui combinent IA, blockchain et design efficace. Toujours prêt pour le prochain défi ! 🚀"
+    ],
+    "discoverGamesBtn": "Découvrez mes jeux ! 🎮"
+  }
+}

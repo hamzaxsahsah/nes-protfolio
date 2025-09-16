@@ -1,0 +1,80 @@
+[
+  {
+    "company": "Blackswan Technology",
+    "title": {
+      "fr_fr": "Python Developer / Odoo Consultant / Team Leader",
+      "en_eh": "Python Developer / Odoo Consultant / Team Leader"
+    },
+    "period": {
+      "fr_fr": "Juillet 2025 – Aujourd'hui | Casablanca, Maroc",
+      "en_eh": "July 2025 – Present | Casablanca, Morocco"
+    },
+    "tasks": {
+      "fr_fr": [
+        "Amélioration des fonctionnalités Odoo (GMAO équipements médicaux)",
+        "Intégration Odoo-HubSpot pour synchronisation des affaires",
+        "Optimisation de scripts de migration Odoo (SaaS/Standard/Modifié)",
+        "Rédaction de documentations techniques et fonctionnelles"
+      ],
+      "en_eh": [
+        "Improved Odoo features (CMMS medical equipment)",
+        "Odoo-HubSpot integration for business sync",
+        "Optimized Odoo migration scripts (SaaS/Standard/Modified)",
+        "Wrote technical and functional documentation"
+      ]
+    },
+    "tech": ["Python", "Odoo", "XML", "SQL", "JavaScript"]
+  },
+  {
+    "company": "Karizma Consulting Group",
+    "title": {
+      "fr_fr": "Ingénieur Logiciel, Chef d'Équipe",
+      "en_eh": "Software Engineer, Team Lead"
+    },
+    "period": {
+      "fr_fr": "Novembre 2023 – Juin 2025 | Casablanca, Maroc",
+      "en_eh": "November 2023 – June 2025 | Casablanca, Morocco"
+    },
+    "tasks": {
+      "fr_fr": [
+        "Architecture de systèmes POS dans Odoo",
+        "Management d'équipe et coordination de livraisons",
+        "Composants JavaScript/OWL réutilisables et responsives",
+        "Projets IA : génération SQL via langage naturel, OCR",
+        "Clients : Distra, Maphar, Atlas Steel, CKMining, Transmel"
+      ],
+      "en_eh": [
+        "POS system architecture in Odoo",
+        "Team management and delivery coordination",
+        "Reusable and responsive JavaScript/OWL components",
+        "AI projects: SQL generation via natural language, OCR",
+        "Clients: Distra, Maphar, Atlas Steel, CKMining, Transmel"
+      ]
+    },
+    "tech": ["Python", "JavaScript", "OWL", "Odoo", "Flask", "Django", "PostgreSQL"]
+  },
+  {
+    "company": "Capgemini",
+    "title": {
+      "fr_fr": "Stagiaire Ingénierie Logicielle",
+      "en_eh": "Software Engineering Intern"
+    },
+    "period": {
+      "fr_fr": "Mars 2023 – Septembre 2023 | Casablanca, Maroc",
+      "en_eh": "March 2023 – September 2023 | Casablanca, Morocco"
+    },
+    "tasks": {
+      "fr_fr": [
+        "Reconstruction système gestion badges véhicules",
+        "Interface moderne et responsive",
+        "Optimisation performances et sécurité"
+      ],
+      "en_eh": [
+        "Rebuilt vehicle badge management system",
+        "Modern and responsive interface",
+        "Performance and security optimization"
+      ]
+    },
+    "tech": ["Angular", ".NET Core", "C#", "Drupal", "SQL Server"]
+  }
+]

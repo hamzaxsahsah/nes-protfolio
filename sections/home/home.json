@@ -1,0 +1,16 @@
+{
+  "name": "Hamza SAHSAH",
+  "title": {
+    "fr_fr": "Développeur Fullstack Python/JavaScript",
+    "en_eh": "Fullstack Developer Python/JavaScript"
+  },
+  "description": {
+    "fr_fr": "Passionné par l'IA, la Blockchain et les solutions numériques impactantes",
+    "en_eh": "Passionate about AI, Blockchain, and impactful digital solutions"
+  },
+  "contact": [
+    {"icon": "📍", "text": {"fr_fr": "Casablanca, Maroc", "en_eh": "Casablanca, Morocco"}},
+    {"icon": "📞", "text": "+212601672182"},
+    {"icon": "📧", "text": "sahsah.hamza.dev@gmail.com"}
+  ]
+}
